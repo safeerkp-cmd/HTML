@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background</title>
+</head>
+<body>
+
+<h3>Click the button to change background color</h3>
+
+<button onclick="changeColor()">Click Me</button>
+
+<script>
+function changeColor() {
+    document.body.style.backgroundColor = "lightblue";
+}
+</script>
+
+</body>
+</html>
